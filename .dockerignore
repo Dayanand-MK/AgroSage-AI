@@ -1,0 +1,22 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Python
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+backend/.env
+backend/venv/
+
+# Others
+.git/
+.gitignore
+.dockerignore
+README.md
+implementation_plan.md
+task.md
+walkthrough.md
+ml/Crop_recommendation.csv
