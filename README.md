@@ -4,7 +4,7 @@ AgroSage AI is a comprehensive, data-driven decision support system designed to 
 
 ## 🌐 Live Demo
 You can access the live application here:  
-**[https://agrosage-ai-1045649332725.us-central1.run.app](https://agrosage-ai-1045649332725.us-central1.run.app)**
+**[(https://agrosage-ai.onrender.com)](https://agrosage-ai.onrender.com)**
 
 ## 🚀 Features
 
